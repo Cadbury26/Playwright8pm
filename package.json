@@ -1,0 +1,13 @@
+{
+  "name": "playwright_1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Arrays.js",
+  "scripts": {},
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
